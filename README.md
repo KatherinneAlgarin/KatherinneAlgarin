@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hola, soy Katherinne Cruz Algarín
 
-<!--
-**KatherinneAlgarin/KatherinneAlgarin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Ingeniería en Desarrollo de Software
 
-Here are some ideas to get you started:
+Estudiante de cuarto año con bases en programación orientada a objetos, bases de datos y redes. Me interesa construir sistemas backend que sean seguros desde el diseño, no como un paso adicional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías
+
+```
+Lenguajes:     Java · JavaScript 
+Bases de datos: PostgreSQL · SQL Server
+Herramientas:  Git · GitHub · Office
+Idiomas:       Español (nativo) · Inglés (intermedio)
+```
+
+---
+
+## 📂 Proyectos académicos realizados
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [Sistema Veterinaria](#) | Gestión de consultas médicas para clínica veterinaria | Java · SQL |
+| [Sistema Contabilidad](#) | Módulo de gestión contable con reportes | Java · SQL Server |
+| [WorkLink](#) | Portal de conexión entre empleadores y candidatos | JavaScript · HTML5 · SQL |
+
+
+
+
+## 🏆 Logros
+
+- 🥇 **1er Lugar** — Rally Latinoamericano de Innovación, Categoría Impacto Social (2024)
+- 📡 Curso de Redes — INSAFORP (2023)
+- 📜 Certificación Workeys — Fundación Gloria de Kriete (2023)
+- 📋 Gestión de Proyectos — AFLATOUN · Fundación Gloria de Kriete · PMIEF (2025)
+
