@@ -17,15 +17,14 @@ Idiomas:       Español (nativo) · Inglés (intermedio)
 
 ---
 
-## 📂 Proyectos académicos realizados
+## 📂 Proyectos académicos realizados más destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
 | [Sistema Veterinaria](#) | Gestión de consultas médicas para clínica veterinaria | Java · SQL |
-| [Sistema Contabilidad](#) | Módulo de gestión contable con reportes | Java · SQL Server |
 | [WorkLink](#) | Portal de conexión entre empleadores y candidatos | JavaScript · HTML5 · SQL |
 
-
+*Estos proyectos fueron realizados con la colaboracion de compañeros de la universidad
 
 
 ## 🏆 Logros
